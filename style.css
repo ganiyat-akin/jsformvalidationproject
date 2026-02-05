@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(206, 215, 223);
+    
+}
+h1{
+    text-align: center;
+    margin-top: 50px;
+}
+p{
+    text-align: center;
+    padding: 20px;
+}
+#myform{
+    text-align: center;
+    font-weight: bold;
+    padding-left: 20px;
+   
+}
+.success{
+    text-align: center;
+    color: blue;
+}
+.bg-dark{
+    background-color: black;
+
+}
+.text-light{
+    color: #fff;
+}
+.bg-blue{
+     background-color: rgb(206, 215, 223);
+}
+.big{
+    width: 70px;
+    height: 30px;
+}
+#users{
+    text-align: center;
+}
+#darkmode{
+    margin-left: 10px;
+}
+#sub{
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+.bg-light{
+    background-color: #fff;
+}
+.text-dark{
+    color: black;
+}
+.error{
+    color: red;
+    text-align: center;
+}
+@media (max-width: 600px){
+    #myform{
+        text-align: left;
+        padding-left: 15px;
+    }
+    }
+    

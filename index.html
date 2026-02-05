@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>form Validation page</title>
+</head>
+<body>
+  
+    <h1>User Signup page</h1>
+    
+    <button id="darkmode">Dark Mode</button>
+        
+    <p>Fill in your details below</p>
+
+    <div id="msg"></div><br>
+   <form id="myform">
+
+    <label for="fname">Enter your First name:</label>
+  <input type="text" id="fname" ><br><br>
+    <label for="lname">Enter your last name:</label>
+  <input type="text" id="lname" ><br><br>
+  <label for="email">Enter Email address:</label>
+  <input type="email" id="email"  ><br><br>
+  <label for="phone">Enter phone Number:</label>
+  <input type="tel" inputmode="numeric" id="phone"  ><br><br>
+  <div id="msgn"></div>
+  <label for="pswd">Enter password :</label>
+  <input type="password" id="pswd1"  ><br><br>
+  <label for="pwd">Confirm password:</label>
+  <input type="password" id="pswd2" ><br><br>
+  <div id="msg2"></div><br>
+  <input type="submit" id="sub" value="Submit" class="bg-light text-dark big">
+</form> <br>
+<ul id="users"></ul>
+
+
+<script src="main.js"></script>
+</body>
+</html>
